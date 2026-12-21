@@ -1,0 +1,360 @@
+// Deutsch ist die Vorlage: Struktur und Typ aller anderen Sprachen.
+// Texte sind bewusst knapp und eigenständig formuliert; Freigabe durch den Kunden nötig.
+export const de = {
+  meta: {
+    siteName: "Our New Europe",
+    title: "Our New Europe – Wähle dein Europa",
+    description:
+      "Das Online-Referendum für ganz Europa: Brüssel+ oder Bürger+? Stimme in zwei Minuten ab und unterschreibe die Petition für ein Europa der Bürgerinnen und Bürger.",
+  },
+  nav: {
+    home: "Start",
+    bruessel: "Brüssel+",
+    buerger: "Bürger+",
+    about: "Über mich",
+    contact: "Kontakt",
+    faq: "FAQ",
+    statistik: "Statistik",
+    begriffe: "Begriffe",
+    dokumente: "Dokumente",
+    kurz: "Das Wichtigste in Kürze",
+    blog: "News",
+    more: "Mehr",
+  },
+  ui: {
+    skip: "Zum Inhalt springen",
+    menu: "Menü",
+    close: "Schliessen",
+    language: "Sprache",
+    vote: "Jetzt abstimmen",
+    petition: "Petition unterschreiben",
+    readMore: "Weiterlesen",
+    back: "Zurück",
+    rights: "Alle Rechte vorbehalten",
+    translationNote: "Maschinell übersetzt – Gegenlesen durch Muttersprachler steht noch aus.",
+    openNew: "In neuem Tab öffnen",
+    soon: "Folgt in Kürze",
+  },
+  home: {
+    eyebrow: "Das Referendum für ganz Europa",
+    title: "Welches Europa wählst du?",
+    lead:
+      "Zum ersten Mal können Menschen in 51 Ländern gemeinsam entscheiden, wie Europa in Zukunft regiert wird. Es dauert zwei Minuten.",
+    sub: "Kompromiss zwischen Ukraine und Russland – mehr Demokratie und Freiheit in Europa.",
+    cta: "Wähle jetzt dein Europa",
+    ctaSecondary: "Das Wichtigste in Kürze",
+    facts: [
+      { value: 51, label: "Länder stimmen mit" },
+      { value: 27, label: "davon EU-Länder" },
+      { value: 5, label: "Sprachen" },
+      { value: 2014, label: "gestartet im Jahr", plain: true },
+    ],
+    chooseTitle: "Du hast die Wahl",
+    chooseLead: "Zwei Szenarien für die Zukunft Europas. Tippe auf eines und sieh den Unterschied.",
+    scenarios: {
+      bruessel: {
+        name: "Brüssel+",
+        tag: "Top-down",
+        summary: "Die Europäische Union entscheidet – mit Gesetzen, Steuern und Subventionen.",
+        points: [
+          "Mehr Zentralisierung: die EU entscheidet wie bisher",
+          "Aufrüstung und Sieg der Ukraine",
+          "Vertrauen in Eliten und Berufspolitiker",
+          "Ziel: die Vereinigten Staaten von Europa",
+        ],
+        cta: "Mehr zu Brüssel+",
+      },
+      buerger: {
+        name: "Bürger+",
+        tag: "Bottom-up",
+        summary: "Wir Bürgerinnen und Bürger entscheiden – mit Referenden.",
+        points: [
+          "Dezentralisierung: Entscheide dort, wo sie wirken",
+          "Ukraine: verhandeln, Kompromisse, Frieden",
+          "Vertrauen in die Vernunft mündiger Bürger",
+          "Ziel: mehr «Schweiz» in Europa",
+        ],
+        cta: "Mehr zu Bürger+",
+      },
+    },
+    stepsTitle: "So funktioniert es",
+    steps: [
+      { title: "Wählen", text: "Entscheide dich in zwei Minuten für dein Europa." },
+      { title: "Unterschreiben", text: "Unterstütze die Petition für ein Europa der Bürgerinnen und Bürger." },
+      { title: "Verfolgen", text: "Sieh die Resultate aus 51 Ländern in Echtzeit." },
+    ],
+    liveTitle: "Resultate in Echtzeit",
+    liveLead: "Die Auswertung wird live von der Abstimmungsplattform geladen.",
+    liveMore: "Mehr Statistik zu den 51 Ländern",
+    petitionTitle: "Petition: Unterschriften in Echtzeit",
+    openLive: "Auswertung in neuem Tab öffnen",
+    constitutionTitle: "Eine Verfassung für Europa",
+    constitutionLead:
+      "Für ein vielfältiges, demokratisches, freies und wohlhabendes Europa: ein Verfassungsentwurf von 20 Seiten, inspiriert von der Schweizer Bundesverfassung und verständlich für alle.",
+    quote:
+      "Hätte die EU eine solche Verfassung, würde ich mich mit aller Kraft dafür einsetzen, dass die Schweiz dieser Gemeinschaft Europäischer Staaten ohne Zögern beitritt.",
+    quoteBy: "Leon Schlumpf, alt Bundesrat",
+    conditionsTitle: "Zwei Bedingungen",
+    conditionsLead: "Damit das Elend ein Ende hat:",
+    conditions: [
+      {
+        title: "Wir können entscheiden",
+        text: "Mit Referenden zähmen wir Autokraten, Bürokraten und Eurokraten: sie sind unser Damoklesschwert.",
+      },
+      {
+        title: "Wir wollen entscheiden",
+        text: "Direkte Demokratie ist nicht gratis. Sie verlangt persönlichen Einsatz – nur so werden Rechtsstaat, Menschenrechte und Menschenwürde Wirklichkeit.",
+      },
+    ],
+    howLong: "Wie lange noch?",
+    howLongText: "Jeden Tag mehr Tote, mehr Zerstörung, mehr Elend, mehr Hass.",
+    docsTitle: "Dokumente",
+    newsTitle: "News und Publikationen",
+    newsLead: "Blogbeiträge und Gastartikel.",
+    all: "Alle ansehen",
+  },
+  buerger: {
+    title: "Bürger+",
+    lead: "Direkte Demokratie, Vielfalt und Neutralität – Werte, die Europa stärken.",
+    h2: "Mehr Demokratie für Europa",
+    text:
+      "«Our New Europe» lädt alle Europäerinnen und Europäer ein – ob Befürworter, Gegner oder Kritiker der EU –, erstmals gemeinsam über die Zukunft des Kontinents und die grossen Fragen unserer Zeit abzustimmen: Flucht, Pandemien, Klima und den Krieg in der Ukraine.",
+    countriesTitle: "Diese 51 Länder sind dabei",
+    groups: [
+      { label: "EU-Länder", codes: ["BE","BG","DK","DE","EE","FI","FR","GR","IE","IT","HR","LV","LT","LU","MT","NL","AT","PL","PT","RO","SE","SK","SI","ES","CZ","HU","CY"] },
+      { label: "EU-Kleinstaaten", codes: ["AD","MC","SM","VA"] },
+      { label: "EWR-Länder", codes: ["IS","LI","NO"] },
+      { label: "EU-Beitrittskandidaten", codes: ["AL","MK","ME","RS","TR","UA"] },
+      { label: "Potenzielle Kandidaten", codes: ["BA","XK"] },
+      { label: "Grossbritannien und Schweiz", codes: ["GB","CH"] },
+      { label: "Östliche Partnerschaft", codes: ["AM","AZ","GE","MD","BY"] },
+      { label: "Russland und Kasachstan", codes: ["RU","KZ"] },
+    ],
+    slogans: [
+      "Wir Bürger entscheiden – bottom-up.",
+      "Kompromiss zwischen Ukraine und Russland.",
+      "Mehr Demokratie und Freiheit in Europa.",
+    ],
+  },
+  bruessel: {
+    title: "Brüssel+",
+    lead: "Das Szenario der zentralen Entscheide: mehr Vorschriften, mehr Subventionen, mehr «Brüssel».",
+    points: [
+      "Die EU entscheidet, wie bisher – top-down",
+      "Sieg der Ukraine, Niederlage Russlands",
+      "Die Vereinigten Staaten von Europa (USE)",
+      "Vertrauen ausschliesslich in Berufspolitiker",
+    ],
+    placeholderTitle: "Ausführliche Inhalte folgen",
+    placeholder:
+      "Auf der bisherigen Website ist diese Seite passwortgeschützt. Die ausführlichen Inhalte werden mit dem Kunden ergänzt.",
+  },
+  about: {
+    title: "Schweizer Bürger – überzeugter Europäer – Demokrat",
+    lead: "Der Werdegang von H.L. Schmid, Gründer von Our New Europe.",
+    timeline: [
+      {
+        year: "1960",
+        title: "Der Ausgangspunkt",
+        text: "Schon im Studium überzeugt ihn die Lektüre von Denis de Rougemont: Nur ein demokratisches, föderalistisches, vielfältiges, mehrsprachiges und ein wenig «schweizerisches» Europa hat Aussicht auf dauerhaften Erfolg.",
+      },
+      {
+        year: "1967–1974",
+        title: "Consultant in der Öl- und Gasbranche",
+        text: "Nach dem Studium an der ETH Zürich (Chemie-Ingenieur, später Dr. sc. techn. in Betriebswissenschaft und Operations Research) arbeitet er zwei Jahre in der chemischen Industrie und fünf Jahre in Algerien als Consultant für SONATRACH.",
+      },
+      {
+        year: "1974–2004",
+        title: "Energie- und CO₂-Szenarien",
+        text: "Im Eidgenössischen Energiedepartement erstellt er 15 Jahre lang Energie- und CO₂-Szenarien und leitet dann weitere 15 Jahre die Programme «Energie 2000» und «EnergieSchweiz».",
+      },
+      {
+        year: "1974–2000",
+        title: "Delegierter bei der IEA",
+        text: "Als Schweizer Delegierter bei der Internationalen Energie-Agentur in Paris erlebt er die europäische Energiepolitik aus nächster Nähe. Die aus seiner Sicht undemokratische EU-Verfassung (454 Seiten) bringt ihn dazu, einen verständlichen Entwurf von 20 Seiten zu schreiben.",
+      },
+      {
+        year: "2004",
+        title: "Pensionierung",
+        text: "Als Stiftungsrat der Stiftung Klimarappen hilft er mit, dass die Schweiz ihre Kyoto-Klimaziele erreicht.",
+      },
+      {
+        year: "2014",
+        title: "Gründung von Our New Europe",
+        text: "Angesichts der Krisen der EU startet er das Online-Referendum: Erstmals können Bürgerinnen und Bürger in 51 Ländern ihr Europa wählen.",
+      },
+      {
+        year: "2026",
+        title: "Bürger in ganz Europa – vereinigt euch!",
+        text: "Seit 2014 hat sich die Weltlage grundlegend verändert. Die neue Website bringt das Referendum in fünf Sprachen zu den Menschen.",
+      },
+    ],
+  },
+  contact: {
+    title: "Kontakt",
+    lead: "Fragen? Ich freue mich über deine Nachricht.",
+    name: "H.L. Schmid",
+    role: "Gründer",
+    place: "Herrenschwanden, Schweiz",
+    mail: "E-Mail schreiben",
+    map: "Auf der Karte ansehen",
+  },
+  faq: {
+    title: "Häufig gestellte Fragen",
+    items: [
+      {
+        q: "Warum teilnehmen?",
+        a: "Um Europa zu stärken, braucht es den Anstoss für ein demokratischeres Europa. Die Zukunft Europas liegt in deinen Händen.",
+      },
+      {
+        q: "Welche persönlichen Daten werden verlangt?",
+        a: "Das Land. Für die gültige Petitionsunterschrift zusätzlich Name, Vorname und E-Mail-Adresse.",
+      },
+      {
+        q: "Welche rechtliche Bedeutung hat «Our New Europe»?",
+        a: "Keine rechtliche, aber eine grosse politische: Millionen mündiger Bürgerinnen und Bürger in allen Ländern Europas – auch Russland und Ukraine – setzen sich für ein demokratisches, vielfältiges, friedliches und freies Europa ein.",
+      },
+      {
+        q: "Was geschieht mit meinen Daten?",
+        a: "Alle für die Teilnahme erforderlichen Daten bleiben geheim und werden nicht veröffentlicht.",
+      },
+    ],
+  },
+  statistik: {
+    title: "Statistik in Echtzeit",
+    lead: "Die Detailresultate des Referendums für 48 europäische und 3 teilweise europäische Länder (Türkei, Russland, Kasachstan), zusammen 51 Länder.",
+    table1: "Tabelle 1: Szenarien – das letzte Wort",
+    table2: "Tabelle 2: Verfassung und Petition",
+    petitionMap: "Petitionskarte",
+    cta: "Ich will abstimmen",
+    fallback: "Die Auswertung wird nicht angezeigt?",
+  },
+  begriffe: {
+    title: "Begriffe",
+    lead: "Fünf Begriffe, die erklären, was Our New Europe will.",
+    sections: [
+      {
+        key: "A",
+        title: "Föderalismus",
+        text: "Er bewahrt die kulturelle, sprachliche und politische Vielfalt der europäischen Länder und Völker. Im Bundesstaat behalten die Mitglieder einen Teil ihrer Eigenständigkeit, im Zentralstaat dagegen wird die Macht von der Hauptstadt aus ausgeübt.",
+        points: [],
+      },
+      {
+        key: "B",
+        title: "Subsidiarität",
+        text: "Auf europäischer Ebene wird nur geregelt, was wirklich nötig ist. Alles, was Länder und Regionen gleich gut oder besser selbst regeln können, bleibt bei ihnen: Lokale Behörden sind näher bei den Menschen und schützen Minderheiten, Sprachen und Eigenheiten besser als Dekrete aus Brüssel.",
+        points: [],
+      },
+      {
+        key: "C",
+        title: "Parlamentarische und direkte Demokratie",
+        text: "In einem bürgernahen Europa haben die Bürger in allen wichtigen Fragen das erste Wort (Verfassungsinitiative) und das letzte (Gesetzesreferendum). Regierung und Parlament bleiben wichtig, müssen aber mehr mit und für die Bürger regieren. Dank Referenden wird die repräsentative Demokratie repräsentativer.",
+        points: [],
+      },
+      {
+        key: "D",
+        title: "Minderheitenschutz",
+        text: "Damit direkte Demokratie nicht zur Diktatur der Mehrheit wird, braucht es verfassungsmässig garantierten Schutz. Die Mehrheit gewährt Minderheiten mehr Rechte, als sie für sich selbst beansprucht. So wird sie zur semi-direkten Demokratie:",
+        points: [
+          "Regierung und Parlament prüfen alle Volksinitiativen und setzen die Entscheide um.",
+          "In einer Länderkammer (Senat) hat ein kleines Land gleich viel Gewicht wie ein grosses.",
+          "Proporzwahlen bilden auch Minderheiten in Parlament und Regierung ab.",
+          "Ein Quorum verhindert Entscheide mit 51 zu 49 Prozent.",
+          "Das doppelte Mehr von Volk und Ländern gibt Bürgern kleiner Länder pro Kopf mehr Gewicht.",
+          "Ein Verfassungsgericht kann Volks- und Parlamentsentscheide unter Bedingungen aufheben.",
+        ],
+      },
+      {
+        key: "E",
+        title: "Demokratie, Föderalismus und Subsidiarität in der EU",
+        text: "Grundsätzlich ist auch in der EU niemand gegen Demokratie und Subsidiarität. Gleichzeitig verlangen dieselben Stimmen immer mehr Kompetenzen für die EU und lehnen europaweite Referenden ab, weil die Materie zu komplex sei.",
+        points: [],
+      },
+    ],
+  },
+  dokumente: {
+    title: "Dokumente",
+    lead: "Die Grundlagen von Our New Europe zum Lesen und Herunterladen.",
+    filter: { all: "Alle", manifest: "Manifest", petition: "Petition", verfassung: "Verfassung" },
+    items: [
+      {
+        cat: "manifest",
+        date: "30. Oktober 2025",
+        title: "Demokratisches Manifest für Frieden, Freiheit und unser neues Europa",
+        text: "Das Manifest von Our New Europe.",
+        href: null as string | null,
+      },
+      {
+        cat: "verfassung",
+        date: "24. Juli 2020",
+        title: "Verfassung einer Gemeinschaft Europäischer Staaten",
+        text: "Der Verfassungsentwurf in 20 Seiten, inspiriert von der Schweizer Bundesverfassung.",
+        href: null,
+      },
+      {
+        cat: "petition",
+        date: "24. Juli 2020",
+        title: "Petition für ein Europa der Bürgerinnen und Bürger in 51 europäischen Ländern",
+        text: "Die Petition zum Unterschreiben und als PDF.",
+        href: "http://our-new-europe.org/wp-content/uploads/2020/07/Petition-d.pdf" as string | null,
+      },
+    ],
+    download: "PDF öffnen",
+  },
+  kurz: {
+    title: "Das Wichtigste in Kürze",
+    lead: "Zwei Szenarien, ein Klick: Wähle sofort Bürger+ oder Brüssel+.",
+    founder: "Wir schaffen das – mit Referenden! H.L. Schmid, Gründer",
+    buerger: {
+      name: "Bürger+",
+      claim: "Demokratie, Vielfalt, Freiheit und Wohlfahrt in ganz Europa.",
+      points: [
+        "Wir Bürger entscheiden – bottom-up",
+        "Kompromiss zwischen Ukraine und Russland",
+        "Mehr Demokratie und Freiheit in Europa",
+        "Vertrauen in gewählte Milizpolitiker",
+      ],
+    },
+    bruessel: {
+      name: "Brüssel+",
+      claim: "Mehr Vorschriften, Reglemente und Subventionen für die EU.",
+      points: [
+        "Die EU entscheidet, wie immer – top-down",
+        "Sieg der Ukraine, Niederlage Russlands",
+        "Die Vereinigten Staaten von Europa (USE)",
+        "Vertrauen ausschliesslich in Berufspolitiker",
+      ],
+    },
+    vote: "Hier abstimmen",
+  },
+  blog: {
+    title: "News und Publikationen",
+    lead: "Blogbeiträge und Gastartikel.",
+    category: "Gastbeitrag",
+    items: [
+      {
+        slug: "demokratie-und-buergerbeteiligung-in-europa",
+        date: "30. September 2025",
+        title: "Demokratie und Bürgerbeteiligung in Europa",
+        excerpt: "Drei grundsätzliche Fragen zum Krieg in der Ukraine und zur Rolle der Bürger.",
+        href: "http://our-new-europe.org/demokratie-und-buergerbeteiligung-in-europa/",
+      },
+      {
+        slug: "russischsprachiger-ukrainischer-journalist",
+        date: "24. März 2023",
+        title: "Russischsprachiger ukrainischer Journalist",
+        excerpt: "Ein Gastbeitrag zur Sicht eines russischsprachigen Journalisten aus der Ukraine.",
+        href: "http://our-new-europe.org/dalvan-museum-street-art-view-2/",
+      },
+    ],
+    original: "Beitrag lesen",
+  },
+  footer: {
+    tagline: "Das Referendum für ein Europa der Bürgerinnen und Bürger.",
+    explore: "Entdecken",
+    contact: "Kontakt",
+  },
+  notFound: { title: "Seite nicht gefunden", text: "Diese Seite gibt es nicht.", home: "Zur Startseite" },
+};
+
+export type Dict = typeof de;
