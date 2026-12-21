@@ -17,7 +17,7 @@ export function Footer({ lang, d }: { lang: Locale; d: Dict }) {
     <footer className="mt-24 bg-ink text-paper">
       <div className="container-x grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <Logo onDark id="f" />
+          <Logo onDark />
           <p className="mt-4 max-w-xs text-paper/70">{d.footer.tagline}</p>
           {lang !== "de" && <p className="mt-4 max-w-xs text-xs text-paper/50">{d.ui.translationNote}</p>}
         </div>
