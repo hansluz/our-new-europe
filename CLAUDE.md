@@ -23,6 +23,7 @@ Deutsch (Vorlage), Französisch, Italienisch, Englisch, Russisch.
 - `src/app/[lang]/…` Seiten (`page.tsx` lädt Wörterbuch, `view.tsx` zeigt es an).
 - `src/components/` Header, Footer, Dots (51 Punkte = 51 Länder), ScenarioToggle, Timeline, Counter, LiveEmbed, DocFilter, Reveal.
 - Design-Tokens in `src/app/globals.css`: Papier `#f7f3ea`, Tinte (Schwarz) `#16171b`, Bürger+ Morgenrot `#e8502f`, Brüssel+ Kobalt `#2744c8`.
+- Logo: rundes Flaggen-Mosaik (DE FR IT / NL CH UA / ES SE PL, Mitte Schweiz) in `src/components/Logo.tsx`; Favicon `src/app/icon.svg` ist dieselbe Zeichnung. Bei Änderungen beide anpassen. Das Original-Logo der alten Seite liegt noch nicht vor.
 - Animationen respektieren «Bewegung reduzieren» (`MotionConfig reducedMotion="user"`).
 
 ## Externe Dienste (bleiben bestehen)
