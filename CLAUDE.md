@@ -22,7 +22,7 @@ Deutsch (Vorlage), Französisch, Italienisch, Englisch, Russisch.
 ## Aufbau
 - `src/app/[lang]/…` Seiten (`page.tsx` lädt Wörterbuch, `view.tsx` zeigt es an).
 - `src/components/` Header, Footer, Dots (51 Punkte = 51 Länder), ScenarioToggle, Timeline, Counter, LiveEmbed, DocFilter, Reveal.
-- Design-Tokens in `src/app/globals.css`: Papier `#f7f3ea`, Tinte `#0d1b3d`, Bürger+ Morgenrot `#e8502f`, Brüssel+ Kobalt `#2744c8`.
+- Design-Tokens in `src/app/globals.css`: Papier `#f7f3ea`, Tinte (Schwarz) `#16171b`, Bürger+ Morgenrot `#e8502f`, Brüssel+ Kobalt `#2744c8`.
 - Animationen respektieren «Bewegung reduzieren» (`MotionConfig reducedMotion="user"`).
 
 ## Externe Dienste (bleiben bestehen)
