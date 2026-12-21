@@ -1,7 +1,7 @@
 # Our New Europe – Projektanleitung
 
 Website für das Online-Referendum «Our New Europe» (Inhaber: H.L. Schmid, Herrenschwanden, CH).
-Test-Hosting auf Vercel (Push auf `main` = neue Version). Die Domain our-new-europe.org wird später umgestellt.
+Test-Hosting auf Vercel (Push auf `main` = neue Version; `vercel.json` setzt das Framework auf Next.js). Die Domain our-new-europe.org wird später umgestellt.
 
 **Lies zuerst `AGENTS.md` und die Next.js-Doku in `node_modules/next/dist/docs/`.** Diese Next-Version (16) kann von deinem Wissen abweichen (z. B. `proxy.ts` statt `middleware.ts`).
 
